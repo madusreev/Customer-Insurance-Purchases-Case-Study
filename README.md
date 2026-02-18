@@ -88,17 +88,23 @@ Predictions were tested for the following scenarios:
 
 ### Scenario 1
 
-- Age 30, Salary 87,000  
-- Age 40, No Salary  
-- Age 40, Salary 100,000  
-- Age 50, No Salary  
+| Age | Salary    | Prediction      |
+| --- | --------- | --------------- |
+| 30  | 87,000    | Likely Purchase |
+| 40  | No Salary | Unlikely        |
+| 40  | 100,000   | Likely Purchase |
+| 50  | No Salary | Unlikely        |
+
 
 ### Scenario 2
 
-- Age 18, No Salary  
-- Age 22, Salary 600,000  
-- Age 35, Salary 2,500,000  
-- Age 60, Salary 100,000,000  
+| Age | Salary      | Prediction  |
+| --- | ----------- | ----------- |
+| 18  | No Salary   | Unlikely    |
+| 22  | 600,000     | Likely      |
+| 35  | 2,500,000   | Very Likely |
+| 60  | 100,000,000 | Likely      |
+
 
 The trained model predicts whether each profile is likely to purchase insurance.
 
